@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dijkstra Algorithm Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; padding: 20px; }
+        input, button { margin: 5px 0; padding: 5px; }
+        #output { margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <h1>Dijkstra's Algorithm in JavaScript</h1>
+    <p>Graph: <code>A→B:4, A→C:2, B→C:5, B→D:10, C→D:3</code></p>
+
+    <label for="startNode">Enter Start Node:</label>
+    <input type="text" id="startNode" placeholder="A, B, C, or D" maxlength="1">
+    <button id="runBtn">Compute Shortest Paths</button>
+
+    <div id="output"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
